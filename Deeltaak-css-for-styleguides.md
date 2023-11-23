@@ -1,6 +1,8 @@
 In deze deeltaak hebben we geleerd over custom properties. Ik heb een aantal toegepast in mijn code. 
 
-Properties:
+***
+
+Toegepaste properties:
 
 - ` --p-width: 35em;` 
 

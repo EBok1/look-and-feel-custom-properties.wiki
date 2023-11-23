@@ -1,27 +1,32 @@
-In deze deeltaak hebben we geleerd over custom properties. Ik heb een aantal toegepast in mijn code. 
+Tijdens deze deeltaak hebben we geleerd over custom properties. <br>
+Ik heb een aantal custom properties toegepast in mijn code. <br> 
+Bij de eerste krijgen alle html elementen een maximale breedte van 35em als deze wordt gebruikt. Ik heb dit toegepast op alle p elementen. <br>
+Bij de tweede krijgen alle html elementen een whitespace van 0.5em als deze wordt gebruikt. Ik heb dit toegepast de padding van alle h2 elementen. <br>
+Bij de derde krijgen alle html elementen een bepaalde lettertype als deze wordt gebruikt. Ik heb dit toegepast op alle code elementen. <br>
+Bij de vierde krijgen net zoals bij nummer 3 alle html elementen een bepaalde lettertype als deze wordt gebruikt. Ik heb dit toegepast op de font-family. 
 
 ***
 
 Toegepaste properties:
 
-- ` --p-width: 35em;` 
+1. ` --p-width: 35em;` 
 
 `p { max-width: var(--p-width); }`<br> <br>
 
 
-- ` --ws: .5em; ` 
+2. ` --ws: .5em; ` 
 
 `section h2 { padding-bottom:var(--ws); }` <br> <br> 
 
   
  ` /* font properties */` 
 
-- ` --code-font: "Source Code Pro", monospace;`
+3. ` --code-font: "Source Code Pro", monospace;`
 
 `code { font-family: var(--code-font); }` <br> <br>
 
 
-- ` --primary-font: "Avenir-roman", "Montserrat", "Poppins", sans-serif;` 
+4. ` --primary-font: "Avenir-roman", "Montserrat", "Poppins", sans-serif;` 
 
 ` font-family: var(--primary-font);`<br> <br>
 
